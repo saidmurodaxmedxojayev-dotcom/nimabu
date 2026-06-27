@@ -1,0 +1,297 @@
+.ekran {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 400px;
+}
+
+.ota {
+    border: 2px solid rgba(0, 0, 0, 0.552);
+    height: 200px;
+    width: 400px;
+
+}
+
+.kaktus1 {
+    position: absolute;
+    width: 20px;
+    top: 210px;
+    left: 945px;
+    animation-name: k1;
+    animation-timing-function: linear;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+.kaktus2 {
+    position: absolute;
+    width: 14px;
+    top: 220px;
+    left: 945px;
+    animation-name: k2;
+    animation-timing-function: linear;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-delay: 1.4s;
+
+
+}
+
+
+
+
+
+.kaktus3 {
+    position: absolute;
+    width: 20px;
+    top: 210px;
+    left: 945px;
+    animation-name: k3;
+    animation-timing-function: linear;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-delay: 1.2s;
+}
+
+.dino {
+    position: absolute;
+    top: 210px;
+    left: 640px;
+    width: 40px;
+    border-radius: 99px;
+    animation-duration: 0.9s;
+    animation-timing-function: ease-in-out;
+    
+        transition: 0.9s;
+}
+
+
+.a {
+    border-bottom: 2px dashed rgba(0, 0, 0, 0.625);
+    width: 400px;
+    height: 170px;
+animation-name: aa;
+
+animation-iteration-count: infinite;
+animation-duration: 12s;
+animation-delay: 6s;
+}
+
+.sak {
+    margin-top: 20px;
+    width: 120px;
+    height: 50px;
+    border-radius: 10px;
+    font-size: 20px;
+    background-color: white;
+    transition: 0.9s;
+}
+
+
+
+.sak:active .dino {
+        transition: 0.3s;
+transform: translateY(-80px);
+
+
+
+}
+
+
+
+
+
+
+
+h1{
+    text-align: center;
+}
+@keyframes aa{
+    0%{
+background-color: white;
+
+
+    }
+1%{
+    background: url(https://cdn.theatlantic.com/thumbor/EmW-E0FwUa0MhOoGk0BXYyBiBm0=/0x0:1718x1718/1718x1718/media/files/est/space-calculator/background6.jpg) no-repeat center/cover;;
+}
+   
+50%{
+    background: url(https://cdn.theatlantic.com/thumbor/EmW-E0FwUa0MhOoGk0BXYyBiBm0=/0x0:1718x1718/1718x1718/media/files/est/space-calculator/background6.jpg) no-repeat center/cover;;
+}
+51%{
+background-color: white;
+
+
+    }
+75%{
+    background-color: white;
+}
+
+
+
+100%{
+    background-color: white;
+}
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@keyframes d1 {
+    0% {
+        position: absolute;
+        top: 210px;
+        left: 640px;
+    }
+    50% {
+        position: absolute;
+        top: 140px;
+        left: 640px;
+
+
+    }
+    
+
+    100% {
+        position: absolute;
+        top: 210px;
+        left: 640px;
+    }
+
+}
+
+
+@keyframes k1 {
+    0% {
+        position: absolute;
+        top: 210px;
+        left: 945px;
+
+
+    }
+
+    100% {
+        position: absolute;
+        top: 210px;
+        left: 565px;
+    }
+
+
+}
+
+@keyframes k2 {
+    0% {
+        position: absolute;
+        top: 220px;
+        left: 945px;
+
+
+    }
+
+    100% {
+        position: absolute;
+        top: 220px;
+        left: 565px;
+    }
+
+
+}
+
+@keyframes k3 {
+    0% {
+        position: absolute;
+        top: 210px;
+        left: 945px;
+
+
+    }
+
+    100% {
+        position: absolute;
+        top: 210px;
+        left: 565px;
+    }
+
+
+}
+
+
+
+.grey{
+    color: gray;
+    font-size: 25px;
+
+}
+
+h1{
+text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
